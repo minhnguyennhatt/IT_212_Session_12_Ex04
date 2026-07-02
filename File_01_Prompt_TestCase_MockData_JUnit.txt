@@ -1,0 +1,34 @@
+FILE 01 - PROMPT BÀI 04: Sinh Test Case và dữ liệu kiểm thử tự động
+
+Prompt 01 - Sinh Test Case:
+Bạn hãy đóng vai Senior QA Engineer có kinh nghiệm kiểm thử API Spring Boot trong lĩnh vực ngân hàng số.
+Dựa trên API đăng ký mở tài khoản cơ bản với input: fullName, phone, email, citizenId và output: accountId, accountNumber, status,
+hãy sinh danh sách Test Case dạng bảng gồm:
+- Positive Test Case
+- Negative Test Case
+- Boundary Test Case
+Mỗi test case gồm: Test Case ID, Loại test, Mục tiêu, Input, Expected Result, Priority, Ghi chú.
+
+Prompt 02 - Sinh Mock Data:
+Hãy sinh 50 dòng dữ liệu kiểm thử dạng CSV cho API đăng ký mở tài khoản.
+Các cột gồm: fullName, phone, email, citizenId.
+Yêu cầu:
+- Tên khách hàng là tên người Việt Nam.
+- Số điện thoại dùng đầu số Việt Nam như 032, 033, 034, 035, 036, 037, 038, 039, 070, 076, 077, 078, 079, 081, 082, 083, 084, 085, 086, 088, 089, 090, 091, 092, 093, 094, 096, 097, 098.
+- citizenId gồm đúng 12 chữ số.
+- Email đúng định dạng.
+
+Prompt 03 - Sinh Unit Test:
+Dựa trên code Spring Boot ở bài 03, hãy viết JUnit Test cho luồng đăng ký tài khoản.
+Yêu cầu:
+- Sử dụng JUnit 5.
+- Sử dụng Mockito khi cần.
+- Test Service register thành công.
+- Test Controller register trả HTTP 200.
+- Test validation lỗi khi fullName rỗng.
+- Test validation lỗi khi email sai định dạng.
+- Test validation lỗi khi citizenId không đủ 12 số.
+- Có comment tiếng Việt giải thích từng test.
+
+Prompt 04 - Tối ưu test:
+Hãy rà soát mã test vừa sinh, bổ sung các assert cần thiết, đặt tên method rõ ràng theo chuẩn should_DoSomething_When_Condition, và đảm bảo test có thể chạy trong Spring Boot project.
